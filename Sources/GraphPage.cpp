@@ -813,7 +813,7 @@ void loginPage(void)
 							{
 								if (getClientPtrFromName(userLoginName)->situation == 1)
 								{
-									MessageBox(hWnd, "抱歉,您已被封禁,请拨打13894980185联系管理员以解封", " ", MB_OKCANCEL);
+									MessageBox(hWnd, "抱歉,您已被封禁,请拨打00000000000联系管理员以解封", " ", MB_OKCANCEL);
 								}
 								else
 								{
@@ -877,13 +877,13 @@ void loginPage(void)
 								{
 									if (getClientPtrFromName(userLoginName)->situation == 1)
 									{
-										MessageBox(hWnd, "抱歉,您已被封禁,请拨打13894980185联系管理员解封", " ", MB_OKCANCEL);
+										MessageBox(hWnd, "抱歉,您已被封禁,请拨打00000000000联系管理员解封", " ", MB_OKCANCEL);
 									}
 									else if ((getClientPtrFromName(userLoginName)->situation == 0) && count >= 5)
 									{
 										getClientPtrFromName(userLoginName)->situation = 1;
 										rebuildClientFile(clientHead);
-										MessageBox(hWnd, "抱歉,由于操作频繁，您已被封禁，请拨打13894980185联系管理员解封", " ", MB_OKCANCEL);
+										MessageBox(hWnd, "抱歉,由于操作频繁，您已被封禁，请拨打00000000000联系管理员解封", " ", MB_OKCANCEL);
 									}
 									else
 									{
@@ -1736,12 +1736,12 @@ void userPage(void)
 										tempPtr__->ptr->situation = 1;
 										rebuildRecordFile(recordHead);
 										MessageBox(hWnd, "已为您向管理员递交申请，请耐心等待", " ", MB_OKCANCEL);
-										MessageBox(hWnd, "如有其他问题，请拨打客服热线13894980185", " ", MB_OKCANCEL);
+										MessageBox(hWnd, "如有其他问题，请拨打客服热线00000000000", " ", MB_OKCANCEL);
 										cleardevice(); pict();
 									}
 									else if (tempPtr__->ptr->situation == 1)
 									{
-										MessageBox(hWnd, "管理员正在处理，联系电话13894980185", " ", MB_OKCANCEL);
+										MessageBox(hWnd, "管理员正在处理，联系电话00000000000", " ", MB_OKCANCEL);
 									}
 									else
 									{
